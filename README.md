@@ -99,3 +99,7 @@ A production version would add:
 - OAuth over HTTP transport, with the caller and tenant taken from the token
 - Confirmation shown by the client through MCP elicitation. Today `confirm` is set by the model, so it guards against mistakes but does not prove that the user agreed
 - Metrics and traces next to the logs, and an evaluation set for search quality
+
+---
+
+Developed using an AI-assisted workflow.
